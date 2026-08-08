@@ -2,677 +2,672 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID;LANGUAGE=fr:Copyright Index-Education - Index-Education - ProNote2026 2026
 METHOD:PUBLISH
-X-CALSTART:20260731T000000Z
-X-CALEND:20260807T235959Z
-X-WR-CALNAME;LANGUAGE=fr:Calendrier - Berger Julie 04/07/2008 - du 30 juillet 2026 au 07 août 2026
-X-WR-CALDESC;LANGUAGE=fr:Calendrier Berger Julie 02/07/2008 généré par le logiciel PRONOTE (©INDEX ÉDUCATION) le 09 juillet 2026 - LYCEE L.Bramson - semaines 31 - 32
+X-CALSTART:20260810T000000Z
+X-CALEND:20260814T235959Z
+X-WR-CALNAME;LANGUAGE=fr:Calendrier - Berger Julie 04/07/2008 - du 10 août 
+ 2026 au 14 août 2026
+X-WR-CALDESC;LANGUAGE=fr:Calendrier Berger Julie 02/07/2008 généré par le l
+ ogiciel PRONOTE (©INDEX ÉDUCATION) le 08 août 2026 - LYCEE L.Bramson - sem
+ aine 33
 BEGIN:VEVENT
 CATEGORIES:Cours
-DTSTAMP:20260730T081231Z
-LAST-MODIFIED:20260729T120000Z
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
 UID:Cours-90053-1-20260709T091231Z-Index-Education
-DTSTART:20260730T080000Z
-DTEND:20260730T085500Z
+DTSTART:20260810T080000Z
+DTEND:20260810T085500Z
 SUMMARY;LANGUAGE=fr:SES - BLANC E. - [T_SES01] - <1ère G2> SES
 LOCATION;LANGUAGE=fr:S.210
-DESCRIPTION;LANGUAGE=fr:Matière : SES\nProfesseur : BLANC E.\nGroupe : [T_
- SES01]\nPartie de classe : &lt\;1ère G2 SES&gt\;\nSalle : S.210\n\n<stron
- g>Contenu pédagogique : </strong>\n<div>Chapitre 3 Les marchés financiers
-  et la régulation.</div>
-X-ALT-DESC;FMTTYPE=text/html:Matière : SES<br/>Professeur : BLANC E.<br/>G
- roupe : [T_SES01]<br/>Partie de classe : &lt;1ère G2 SES&gt;<br/>Salle : 
- S.210<br/><strong>Contenu pédagogique : </strong><div>Chapitre 3 Les marc
- hés financiers et la régulation.</div>
+DESCRIPTION;LANGUAGE=fr:Matière : SES\nProfesseur : BLANC E.\nGroupe : [T_S
+ ES01]\nPartie de classe : &lt\;1ère G2 SES&gt\;\nSalle : S.210\n\n<strong>
+ Contenu pédagogique : </strong>\n<div>Chapitre 3 Les marchés financiers et
+  la régulation.</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : SES<br/>Professeur : BLANC E.<br/>Gr
+ oupe : [T_SES01]<br/>Partie de classe : &lt;1ère G2 SES&gt;<br/>Salle : S.
+ 210<br/><strong>Contenu pédagogique : </strong><div>Chapitre 3 Les marchés
+  financiers et la régulation.</div>
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Cours
-DTSTAMP:20260730T081231Z
-LAST-MODIFIED:20260729T120000Z
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
 UID:Cours-90054-1-20260709T091231Z-Index-Education
-DTSTART:20260730T090000Z
-DTEND:20260730T095500Z
+DTSTART:20260810T090000Z
+DTEND:20260810T095500Z
 SUMMARY;LANGUAGE=fr:SVT - LEROY C. - [T_SVT01] - <2nde 3> SVT
 LOCATION;LANGUAGE=fr:S.105
-DESCRIPTION;LANGUAGE=fr:Matière : SVT\nProfesseur : LEROY C.\nGroupe : [T_
- SVT01]\nPartie de classe : &lt\;2nde 3 SVT&gt\;\nSalle : S.105\n\n<strong
- >Contenu pédagogique : </strong>\n<div>Chapitre 2 Le changement climatiqu
- e et ses impacts.</div>\n\n<strong>Donné le 09/07/2026 : </strong>\n<div>
- Apprendre les points clés du chapitre 2 (Le changement climatique et ses 
- impacts).</div>
-X-ALT-DESC;FMTTYPE=text/html:Matière : SVT<br/>Professeur : LEROY C.<br/>G
- roupe : [T_SVT01]<br/>Partie de classe : &lt;2nde 3 SVT&gt;<br/>Salle : S
- .105<br/><strong>Contenu pédagogique : </strong><div>Chapitre 2 Le change
- ment climatique et ses impacts.</div><br/><strong>Donné le 09/07/2026 : <
- /strong><div>Apprendre les points clés du chapitre 2 (Le changement clima
- tique et ses impacts).</div>
+DESCRIPTION;LANGUAGE=fr:Matière : SVT\nProfesseur : LEROY C.\nGroupe : [T_S
+ VT01]\nPartie de classe : &lt\;2nde 3 SVT&gt\;\nSalle : S.105\n\n<strong>C
+ ontenu pédagogique : </strong>\n<div>Chapitre 2 Le changement climatique e
+ t ses impacts.</div>\n\n<strong>Donné le 10/08/2026 : </strong>\n<div>Appr
+ endre les points clés du chapitre 2 (Le changement climatique et ses impac
+ ts).</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : SVT<br/>Professeur : LEROY C.<br/>Gr
+ oupe : [T_SVT01]<br/>Partie de classe : &lt;2nde 3 SVT&gt;<br/>Salle : S.1
+ 05<br/><strong>Contenu pédagogique : </strong><div>Chapitre 2 Le changemen
+ t climatique et ses impacts.</div><br/><strong>Donné le 10/08/2026 : </str
+ ong><div>Apprendre les points clés du chapitre 2 (Le changement climatique
+  et ses impacts).</div>
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Cours
-DTSTAMP:20260730T081231Z
-LAST-MODIFIED:20260729T120000Z
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
 UID:Cours-90055-1-20260709T091231Z-Index-Education
-DTSTART:20260730T100000Z
-DTEND:20260730T105500Z
+DTSTART:20260810T100000Z
+DTEND:20260810T105500Z
 SUMMARY;LANGUAGE=fr:LATIN - ROUX M. - [T_LAT01] - <3e A> LAT
 LOCATION;LANGUAGE=fr:S.115
-DESCRIPTION;LANGUAGE=fr:Matière : LATIN\nProfesseur : ROUX M.\nGroupe : [T
- _LAT01]\nPartie de classe : &lt\;3e A LAT&gt\;\nSalle : S.115\n\n<strong>
- Contenu pédagogique : </strong>\n<div>Chapitre 5 La fondation de Rome : m
- ythes et légendes.</div>
-X-ALT-DESC;FMTTYPE=text/html:Matière : LATIN<br/>Professeur : ROUX M.<br/>
- Groupe : [T_LAT01]<br/>Partie de classe : &lt;3e A LAT&gt;<br/>Salle : S.
- 115<br/><strong>Contenu pédagogique : </strong><div>Chapitre 5 La fondati
- on de Rome : mythes et légendes.</div>
+DESCRIPTION;LANGUAGE=fr:Matière : LATIN\nProfesseur : ROUX M.\nGroupe : [T_
+ LAT01]\nPartie de classe : &lt\;3e A LAT&gt\;\nSalle : S.115\n\n<strong>Co
+ ntenu pédagogique : </strong>\n<div>Chapitre 5 La fondation de Rome : myth
+ es et légendes.</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : LATIN<br/>Professeur : ROUX M.<br/>G
+ roupe : [T_LAT01]<br/>Partie de classe : &lt;3e A LAT&gt;<br/>Salle : S.11
+ 5<br/><strong>Contenu pédagogique : </strong><div>Chapitre 5 La fondation 
+ de Rome : mythes et légendes.</div>
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Cours
-DTSTAMP:20260730T081231Z
-LAST-MODIFIED:20260729T120000Z
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
 UID:Cours-90056-1-20260709T091231Z-Index-Education
-DTSTART:20260730T110000Z
-DTEND:20260730T115500Z
+DTSTART:20260810T110000Z
+DTEND:20260810T115500Z
 SUMMARY;LANGUAGE=fr:EMC - SIMON N. - [T_EMC01] - <4e B> EMC
 LOCATION;LANGUAGE=fr:S.215
-DESCRIPTION;LANGUAGE=fr:Matière : EMC\nProfesseur : SIMON N.\nGroupe : [T_
- EMC01]\nPartie de classe : &lt\;4e B EMC&gt\;\nSalle : S.215\n\n<strong>C
- ontenu pédagogique : </strong>\n<div>Chapitre 4 La démocratie et ses inst
- itutions.</div>\n\n<strong>Donné le 09/07/2026 : </strong>\n<div>Faire le
- s exercices d'application du chapitre 4.</div>
-X-ALT-DESC;FMTTYPE=text/html:Matière : EMC<br/>Professeur : SIMON N.<br/>G
- roupe : [T_EMC01]<br/>Partie de classe : &lt;4e B EMC&gt;<br/>Salle : S.2
- 15<br/><strong>Contenu pédagogique : </strong><div>Chapitre 4 La démocrat
- ie et ses institutions.</div><br/><strong>Donné le 09/07/2026 : </strong>
- <div>Faire les exercices d'application du chapitre 4.</div>
+DESCRIPTION;LANGUAGE=fr:Matière : EMC\nProfesseur : SIMON N.\nGroupe : [T_E
+ MC01]\nPartie de classe : &lt\;4e B EMC&gt\;\nSalle : S.215\n\n<strong>Con
+ tenu pédagogique : </strong>\n<div>Chapitre 4 La démocratie et ses institu
+ tions.</div>\n\n<strong>Donné le 10/08/2026 : </strong>\n<div>Faire les ex
+ ercices d'application du chapitre 4.</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : EMC<br/>Professeur : SIMON N.<br/>Gr
+ oupe : [T_EMC01]<br/>Partie de classe : &lt;4e B EMC&gt;<br/>Salle : S.215
+ <br/><strong>Contenu pédagogique : </strong><div>Chapitre 4 La démocratie 
+ et ses institutions.</div><br/><strong>Donné le 10/08/2026 : </strong><div
+ >Faire les exercices d'application du chapitre 4.</div>
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Cours
-DTSTAMP:20260730T081231Z
-LAST-MODIFIED:20260729T120000Z
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
 UID:Cours-90057-1-20260709T091231Z-Index-Education
-DTSTART:20260730T140000Z
-DTEND:20260730T145500Z
+DTSTART:20260810T140000Z
+DTEND:20260810T145500Z
 SUMMARY;LANGUAGE=fr:PHILOSOPHIE - VATTIER V. - [T_PHIL01] - <Tle G1> PHIL
 LOCATION;LANGUAGE=fr:D.151
-DESCRIPTION;LANGUAGE=fr:Matière : PHILOSOPHIE\nProfesseur : VATTIER V.\nGr
- oupe : [T_PHIL01]\nPartie de classe : &lt\;Tle G1 PHIL&gt\;\nSalle : D.15
- 1\n\n<strong>Contenu pédagogique : </strong>\n<div>Chapitre 4 Le travail 
- et la technique.</div>
-X-ALT-DESC;FMTTYPE=text/html:Matière : PHILOSOPHIE<br/>Professeur : VATTIE
- R V.<br/>Groupe : [T_PHIL01]<br/>Partie de classe : &lt;Tle G1 PHIL&gt;<b
- r/>Salle : D.151<br/><strong>Contenu pédagogique : </strong><div>Chapitre
-  4 Le travail et la technique.</div>
+DESCRIPTION;LANGUAGE=fr:Matière : PHILOSOPHIE\nProfesseur : VATTIER V.\nGro
+ upe : [T_PHIL01]\nPartie de classe : &lt\;Tle G1 PHIL&gt\;\nSalle : D.151\
+ n\n<strong>Contenu pédagogique : </strong>\n<div>Chapitre 4 Le travail et 
+ la technique.</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : PHILOSOPHIE<br/>Professeur : VATTIER
+  V.<br/>Groupe : [T_PHIL01]<br/>Partie de classe : &lt;Tle G1 PHIL&gt;<br/
+ >Salle : D.151<br/><strong>Contenu pédagogique : </strong><div>Chapitre 4 
+ Le travail et la technique.</div>
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Cours
-DTSTAMP:20260731T081231Z
-LAST-MODIFIED:20260730T120000Z
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
+UID:Cours-90078-1-20260716T091231Z-Index-Education
+DTSTART:20260810T150000Z
+DTEND:20260810T155500Z
+SUMMARY;LANGUAGE=fr:EMC - SIMON N. - [T_EMC01] - <4e B> EMC
+LOCATION;LANGUAGE=fr:S.215
+DESCRIPTION;LANGUAGE=fr:Matière : EMC\nProfesseur : SIMON N.\nGroupe : [T_E
+ MC01]\nPartie de classe : &lt\;4e B EMC&gt\;\nSalle : S.215\n\n<strong>Con
+ tenu pédagogique : </strong>\n<div>Chapitre 5 Les médias et l'information.
+ </div>\n\n<strong>Donné le 10/08/2026 : </strong>\n<div>Faire les exercice
+ s d'application du chapitre 5.</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : EMC<br/>Professeur : SIMON N.<br/>Gr
+ oupe : [T_EMC01]<br/>Partie de classe : &lt;4e B EMC&gt;<br/>Salle : S.215
+ <br/><strong>Contenu pédagogique : </strong><div>Chapitre 5 Les médias et 
+ l'information.</div><br/><strong>Donné le 10/08/2026 : </strong><div>Faire
+  les exercices d'application du chapitre 5.</div>
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Cours
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
+UID:Cours-90083-1-20260717T091231Z-Index-Education
+DTSTART:20260810T160000Z
+DTEND:20260810T165500Z
+SUMMARY;LANGUAGE=fr:MATHÉMATIQUES - DUPONT J. - [T_MATH01] - <1ère G2> MATH
+LOCATION;LANGUAGE=fr:S.101
+DESCRIPTION;LANGUAGE=fr:Matière : MATHÉMATIQUES\nProfesseur : DUPONT J.\nGr
+ oupe : [T_MATH01]\nPartie de classe : &lt\;1ère G2 MATH&gt\;\nSalle : S.10
+ 1\n\n<strong>Contenu pédagogique : </strong>\n<div>Chapitre 6 Les statisti
+ ques et probabilités.</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : MATHÉMATIQUES<br/>Professeur : DUPON
+ T J.<br/>Groupe : [T_MATH01]<br/>Partie de classe : &lt;1ère G2 MATH&gt;<b
+ r/>Salle : S.101<br/><strong>Contenu pédagogique : </strong><div>Chapitre 
+ 6 Les statistiques et probabilités.</div>
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Cours
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
 UID:Cours-90058-1-20260710T091231Z-Index-Education
-DTSTART:20260731T080000Z
-DTEND:20260731T085500Z
+DTSTART:20260811T080000Z
+DTEND:20260811T085500Z
 SUMMARY;LANGUAGE=fr:ALLEMAND - WEBER H. - [T_ALL01] - <3e A> ALL
 LOCATION;LANGUAGE=fr:S.110
-DESCRIPTION;LANGUAGE=fr:Matière : ALLEMAND\nProfesseur : WEBER H.\nGroupe 
- : [T_ALL01]\nPartie de classe : &lt\;3e A ALL&gt\;\nSalle : S.110\n\n<str
- ong>Contenu pédagogique : </strong>\n<div>Chapitre 5 Le système scolaire 
- en Allemagne.</div>
-X-ALT-DESC;FMTTYPE=text/html:Matière : ALLEMAND<br/>Professeur : WEBER H.<
- br/>Groupe : [T_ALL01]<br/>Partie de classe : &lt;3e A ALL&gt;<br/>Salle 
- : S.110<br/><strong>Contenu pédagogique : </strong><div>Chapitre 5 Le sys
- tème scolaire en Allemagne.</div>
+DESCRIPTION;LANGUAGE=fr:Matière : ALLEMAND\nProfesseur : WEBER H.\nGroupe :
+  [T_ALL01]\nPartie de classe : &lt\;3e A ALL&gt\;\nSalle : S.110\n\n<stron
+ g>Contenu pédagogique : </strong>\n<div>Chapitre 5 Le système scolaire en 
+ Allemagne.</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : ALLEMAND<br/>Professeur : WEBER H.<b
+ r/>Groupe : [T_ALL01]<br/>Partie de classe : &lt;3e A ALL&gt;<br/>Salle : 
+ S.110<br/><strong>Contenu pédagogique : </strong><div>Chapitre 5 Le systèm
+ e scolaire en Allemagne.</div>
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Cours
-DTSTAMP:20260731T081231Z
-LAST-MODIFIED:20260730T120000Z
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
 UID:Cours-90059-1-20260710T091231Z-Index-Education
-DTSTART:20260731T090000Z
-DTEND:20260731T095500Z
+DTSTART:20260811T090000Z
+DTEND:20260811T095500Z
 SUMMARY;LANGUAGE=fr:FRANÇAIS - LEFEVRE P. - [T_FR01] - <2nde 3> FR
 LOCATION;LANGUAGE=fr:Amphi A
-DESCRIPTION;LANGUAGE=fr:Matière : FRANÇAIS\nProfesseur : LEFEVRE P.\nGroup
- e : [T_FR01]\nPartie de classe : &lt\;2nde 3 FR&gt\;\nSalle : Amphi A\n\n
- <strong>Contenu pédagogique : </strong>\n<div>Chapitre 4 La poésie engagé
- e du XXe siècle.</div>\n\n<strong>Donné le 10/07/2026 : </strong>\n<div>R
- elire le chapitre 4 (La poésie engagée du XXe siècle) avant la prochaine 
- séance.</div>
-X-ALT-DESC;FMTTYPE=text/html:Matière : FRANÇAIS<br/>Professeur : LEFEVRE P
- .<br/>Groupe : [T_FR01]<br/>Partie de classe : &lt;2nde 3 FR&gt;<br/>Sall
- e : Amphi A<br/><strong>Contenu pédagogique : </strong><div>Chapitre 4 La
-  poésie engagée du XXe siècle.</div><br/><strong>Donné le 10/07/2026 : </
- strong><div>Relire le chapitre 4 (La poésie engagée du XXe siècle) avant 
- la prochaine séance.</div>
+DESCRIPTION;LANGUAGE=fr:Matière : FRANÇAIS\nProfesseur : LEFEVRE P.\nGroupe
+  : [T_FR01]\nPartie de classe : &lt\;2nde 3 FR&gt\;\nSalle : Amphi A\n\n<s
+ trong>Contenu pédagogique : </strong>\n<div>Chapitre 4 La poésie engagée d
+ u XXe siècle.</div>\n\n<strong>Donné le 11/08/2026 : </strong>\n<div>Relir
+ e le chapitre 4 (La poésie engagée du XXe siècle) avant la prochaine séanc
+ e.</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : FRANÇAIS<br/>Professeur : LEFEVRE P.
+ <br/>Groupe : [T_FR01]<br/>Partie de classe : &lt;2nde 3 FR&gt;<br/>Salle 
+ : Amphi A<br/><strong>Contenu pédagogique : </strong><div>Chapitre 4 La po
+ ésie engagée du XXe siècle.</div><br/><strong>Donné le 11/08/2026 : </stro
+ ng><div>Relire le chapitre 4 (La poésie engagée du XXe siècle) avant la pr
+ ochaine séance.</div>
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Cours
-DTSTAMP:20260731T081231Z
-LAST-MODIFIED:20260730T120000Z
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
 UID:Cours-90060-1-20260710T091231Z-Index-Education
-DTSTART:20260731T100000Z
-DTEND:20260731T105500Z
+DTSTART:20260811T100000Z
+DTEND:20260811T105500Z
 SUMMARY;LANGUAGE=fr:NSI - MOREAU T. - [T_NSI01] - <1ère G2> NSI
 LOCATION;LANGUAGE=fr:Salle Info 1
-DESCRIPTION;LANGUAGE=fr:Matière : NSI\nProfesseur : MOREAU T.\nGroupe : [T
- _NSI01]\nPartie de classe : &lt\;1ère G2 NSI&gt\;\nSalle : Salle Info 1\n
- \n<strong>Contenu pédagogique : </strong>\n<div>Chapitre 5 Les algorithme
- s de tri.</div>
-X-ALT-DESC;FMTTYPE=text/html:Matière : NSI<br/>Professeur : MOREAU T.<br/>
- Groupe : [T_NSI01]<br/>Partie de classe : &lt;1ère G2 NSI&gt;<br/>Salle :
-  Salle Info 1<br/><strong>Contenu pédagogique : </strong><div>Chapitre 5 
- Les algorithmes de tri.</div>
+DESCRIPTION;LANGUAGE=fr:Matière : NSI\nProfesseur : MOREAU T.\nGroupe : [T_
+ NSI01]\nPartie de classe : &lt\;1ère G2 NSI&gt\;\nSalle : Salle Info 1\n\n
+ <strong>Contenu pédagogique : </strong>\n<div>Chapitre 5 Les algorithmes d
+ e tri.</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : NSI<br/>Professeur : MOREAU T.<br/>G
+ roupe : [T_NSI01]<br/>Partie de classe : &lt;1ère G2 NSI&gt;<br/>Salle : S
+ alle Info 1<br/><strong>Contenu pédagogique : </strong><div>Chapitre 5 Les
+  algorithmes de tri.</div>
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Évaluation
-DTSTAMP:20260731T081231Z
-LAST-MODIFIED:20260730T120000Z
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
 UID:Cours-90061-1-20260710T091231Z-Index-Education
-DTSTART:20260731T110000Z
-DTEND:20260731T115500Z
+DTSTART:20260811T110000Z
+DTEND:20260811T115500Z
 SUMMARY;LANGUAGE=fr:Interrogation écrite ESPAGNOL - GARCIA S.
 LOCATION;LANGUAGE=fr:S.102
-DESCRIPTION;LANGUAGE=fr:Matière : ESPAGNOL\nProfesseur : GARCIA S.\nType :
-  Interrogation écrite\nSalle : S.102\n\n<div>Interrogation écrite aujourd
- 'hui sur le chapitre 3 (Le patrimoine culturel de Barcelone), soyez prêts
-  !</div>
-X-ALT-DESC;FMTTYPE=text/html:Matière : ESPAGNOL<br/>Professeur : GARCIA S.
- <br/>Type : Interrogation écrite<br/>Salle : S.102<br/><div>Interrogation
-  écrite aujourd'hui sur le chapitre 3 (Le patrimoine culturel de Barcelon
- e), soyez prêts !</div>
+DESCRIPTION;LANGUAGE=fr:Matière : ESPAGNOL\nProfesseur : GARCIA S.\nType : 
+ Interrogation écrite\nSalle : S.102\n\n<div>Interrogation écrite aujourd'h
+ ui sur le chapitre 3 (Le patrimoine culturel de Barcelone), soyez prêts !<
+ /div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : ESPAGNOL<br/>Professeur : GARCIA S.<
+ br/>Type : Interrogation écrite<br/>Salle : S.102<br/><div>Interrogation é
+ crite aujourd'hui sur le chapitre 3 (Le patrimoine culturel de Barcelone),
+  soyez prêts !</div>
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Cours
-DTSTAMP:20260731T081231Z
-LAST-MODIFIED:20260730T120000Z
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
 UID:Cours-90062-1-20260710T091231Z-Index-Education
-DTSTART:20260731T140000Z
-DTEND:20260731T145500Z
-SUMMARY;LANGUAGE=fr:HISTOIRE-GÉOGRAPHIE - DURAND M. - [T_HG03] - <2nde 3> 
- HG
+DTSTART:20260811T140000Z
+DTEND:20260811T145500Z
+SUMMARY;LANGUAGE=fr:HISTOIRE-GÉOGRAPHIE - DURAND M. - [T_HG03] - <2nde 3> H
+ G
 LOCATION;LANGUAGE=fr:S.301
-DESCRIPTION;LANGUAGE=fr:Matière : HISTOIRE-GÉOGRAPHIE\nProfesseur : DURAND
-  M.\nGroupe : [T_HG03]\nPartie de classe : &lt\;2nde 3 HG&gt\;\nSalle : S
- .301\n\n<strong>Contenu pédagogique : </strong>\n<div>Chapitre 3 La Premi
- ère Guerre mondiale.</div>
-X-ALT-DESC;FMTTYPE=text/html:Matière : HISTOIRE-GÉOGRAPHIE<br/>Professeur 
- : DURAND M.<br/>Groupe : [T_HG03]<br/>Partie de classe : &lt;2nde 3 HG&gt
- ;<br/>Salle : S.301<br/><strong>Contenu pédagogique : </strong><div>Chapi
- tre 3 La Première Guerre mondiale.</div>
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Cours
-DTSTAMP:20260803T081231Z
-LAST-MODIFIED:20260802T120000Z
-UID:Cours-90063-1-20260713T091231Z-Index-Education
-DTSTART:20260803T080000Z
-DTEND:20260803T085500Z
-SUMMARY;LANGUAGE=fr:PHYSIQUE-CHIMIE - MARTIN L. - [T_PC02] - <1ère G2> PC
-LOCATION;LANGUAGE=fr:S.204
-DESCRIPTION;LANGUAGE=fr:Matière : PHYSIQUE-CHIMIE\nProfesseur : MARTIN L.\
- nGroupe : [T_PC02]\nPartie de classe : &lt\;1ère G2 PC&gt\;\nSalle : S.20
- 4\n\n<strong>Contenu pédagogique : </strong>\n<div>Chapitre 2 Les réactio
- ns acido-basiques.</div>\n\n<strong>Donné le 13/07/2026 : </strong>\n<div
- >Faire les exercices d'application du chapitre 2.</div>
-X-ALT-DESC;FMTTYPE=text/html:Matière : PHYSIQUE-CHIMIE<br/>Professeur : MA
- RTIN L.<br/>Groupe : [T_PC02]<br/>Partie de classe : &lt;1ère G2 PC&gt;<b
- r/>Salle : S.204<br/><strong>Contenu pédagogique : </strong><div>Chapitre
-  2 Les réactions acido-basiques.</div><br/><strong>Donné le 13/07/2026 : 
- </strong><div>Faire les exercices d'application du chapitre 2.</div>
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Cours
-DTSTAMP:20260803T081231Z
-LAST-MODIFIED:20260802T120000Z
-UID:Cours-90064-1-20260713T091231Z-Index-Education
-DTSTART:20260803T090000Z
-DTEND:20260803T095500Z
-SUMMARY;LANGUAGE=fr:MATHÉMATIQUES - DUPONT J. - [T_MATH01] - <1ère G2> MAT
- H
-LOCATION;LANGUAGE=fr:S.101
-DESCRIPTION;LANGUAGE=fr:Matière : MATHÉMATIQUES\nProfesseur : DUPONT J.\nG
- roupe : [T_MATH01]\nPartie de classe : &lt\;1ère G2 MATH&gt\;\nSalle : S.
- 101\n\n<strong>Contenu pédagogique : </strong>\n<div>Chapitre 5 Les fonct
- ions exponentielles.</div>
-X-ALT-DESC;FMTTYPE=text/html:Matière : MATHÉMATIQUES<br/>Professeur : DUPO
- NT J.<br/>Groupe : [T_MATH01]<br/>Partie de classe : &lt;1ère G2 MATH&gt;
- <br/>Salle : S.101<br/><strong>Contenu pédagogique : </strong><div>Chapit
- re 5 Les fonctions exponentielles.</div>
+DESCRIPTION;LANGUAGE=fr:Matière : HISTOIRE-GÉOGRAPHIE\nProfesseur : DURAND 
+ M.\nGroupe : [T_HG03]\nPartie de classe : &lt\;2nde 3 HG&gt\;\nSalle : S.3
+ 01\n\n<strong>Contenu pédagogique : </strong>\n<div>Chapitre 3 La Première
+  Guerre mondiale.</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : HISTOIRE-GÉOGRAPHIE<br/>Professeur :
+  DURAND M.<br/>Groupe : [T_HG03]<br/>Partie de classe : &lt;2nde 3 HG&gt;<
+ br/>Salle : S.301<br/><strong>Contenu pédagogique : </strong><div>Chapitre
+  3 La Première Guerre mondiale.</div>
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Évaluation
-DTSTAMP:20260803T081231Z
-LAST-MODIFIED:20260802T120000Z
-UID:Cours-90065-1-20260713T091231Z-Index-Education
-DTSTART:20260803T100000Z
-DTEND:20260803T105500Z
-SUMMARY;LANGUAGE=fr:QCM LATIN - ROUX M.
-LOCATION;LANGUAGE=fr:S.115
-DESCRIPTION;LANGUAGE=fr:Matière : LATIN\nProfesseur : ROUX M.\nType : QCM\
- nSalle : S.115\n\n<div>Un QCM aujourd'hui portant sur le chapitre 5 (La f
- ondation de Rome : mythes et légendes).</div>
-X-ALT-DESC;FMTTYPE=text/html:Matière : LATIN<br/>Professeur : ROUX M.<br/>
- Type : QCM<br/>Salle : S.115<br/><div>Un QCM aujourd'hui portant sur le c
- hapitre 5 (La fondation de Rome : mythes et légendes).</div>
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
+UID:Cours-90079-1-20260716T091231Z-Index-Education
+DTSTART:20260811T150000Z
+DTEND:20260811T155500Z
+SUMMARY;LANGUAGE=fr:Interrogation écrite ALLEMAND - WEBER H.
+LOCATION;LANGUAGE=fr:S.110
+DESCRIPTION;LANGUAGE=fr:Matière : ALLEMAND\nProfesseur : WEBER H.\nType : I
+ nterrogation écrite\nSalle : S.110\n\n<div>Interrogation écrite aujourd'hu
+ i sur le chapitre 6 (Voyager en Autriche et en Suisse), soyez prêts !</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : ALLEMAND<br/>Professeur : WEBER H.<b
+ r/>Type : Interrogation écrite<br/>Salle : S.110<br/><div>Interrogation éc
+ rite aujourd'hui sur le chapitre 6 (Voyager en Autriche et en Suisse), soy
+ ez prêts !</div>
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Cours
-DTSTAMP:20260803T081231Z
-LAST-MODIFIED:20260802T120000Z
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
+UID:Cours-90084-1-20260713T091231Z-Index-Education
+DTSTART:20260811T160000Z
+DTEND:20260811T165500Z
+SUMMARY;LANGUAGE=fr:SES - BLANC E. - [T_SES01] - <1ère G2> SES
+LOCATION;LANGUAGE=fr:S.210
+DESCRIPTION;LANGUAGE=fr:Matière : SES\nProfesseur : BLANC E.\nGroupe : [T_S
+ ES01]\nPartie de classe : &lt\;1ère G2 SES&gt\;\nSalle : S.210\n\n<strong>
+ Contenu pédagogique : </strong>\n<div>Chapitre 4 La mondialisation et ses 
+ effets.</div>\n\n<strong>Donné le 11/08/2026 : </strong>\n<div>Apprendre l
+ es points clés du chapitre 4 (La mondialisation et ses effets).</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : SES<br/>Professeur : BLANC E.<br/>Gr
+ oupe : [T_SES01]<br/>Partie de classe : &lt;1ère G2 SES&gt;<br/>Salle : S.
+ 210<br/><strong>Contenu pédagogique : </strong><div>Chapitre 4 La mondiali
+ sation et ses effets.</div><br/><strong>Donné le 11/08/2026 : </strong><di
+ v>Apprendre les points clés du chapitre 4 (La mondialisation et ses effets
+ ).</div>
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Cours
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
+UID:Cours-90063-1-20260713T091231Z-Index-Education
+DTSTART:20260812T080000Z
+DTEND:20260812T085500Z
+SUMMARY;LANGUAGE=fr:PHYSIQUE-CHIMIE - MARTIN L. - [T_PC02] - <1ère G2> PC
+LOCATION;LANGUAGE=fr:S.204
+DESCRIPTION;LANGUAGE=fr:Matière : PHYSIQUE-CHIMIE\nProfesseur : MARTIN L.\n
+ Groupe : [T_PC02]\nPartie de classe : &lt\;1ère G2 PC&gt\;\nSalle : S.204\
+ n\n<strong>Contenu pédagogique : </strong>\n<div>Chapitre 2 Les réactions 
+ acido-basiques.</div>\n\n<strong>Donné le 12/08/2026 : </strong>\n<div>Fai
+ re les exercices d'application du chapitre 2.</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : PHYSIQUE-CHIMIE<br/>Professeur : MAR
+ TIN L.<br/>Groupe : [T_PC02]<br/>Partie de classe : &lt;1ère G2 PC&gt;<br/
+ >Salle : S.204<br/><strong>Contenu pédagogique : </strong><div>Chapitre 2 
+ Les réactions acido-basiques.</div><br/><strong>Donné le 12/08/2026 : </st
+ rong><div>Faire les exercices d'application du chapitre 2.</div>
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Cours
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
+UID:Cours-90064-1-20260713T091231Z-Index-Education
+DTSTART:20260812T090000Z
+DTEND:20260812T095500Z
+SUMMARY;LANGUAGE=fr:MATHÉMATIQUES - DUPONT J. - [T_MATH01] - <1ère G2> MATH
+LOCATION;LANGUAGE=fr:S.101
+DESCRIPTION;LANGUAGE=fr:Matière : MATHÉMATIQUES\nProfesseur : DUPONT J.\nGr
+ oupe : [T_MATH01]\nPartie de classe : &lt\;1ère G2 MATH&gt\;\nSalle : S.10
+ 1\n\n<strong>Contenu pédagogique : </strong>\n<div>Chapitre 5 Les fonction
+ s exponentielles.</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : MATHÉMATIQUES<br/>Professeur : DUPON
+ T J.<br/>Groupe : [T_MATH01]<br/>Partie de classe : &lt;1ère G2 MATH&gt;<b
+ r/>Salle : S.101<br/><strong>Contenu pédagogique : </strong><div>Chapitre 
+ 5 Les fonctions exponentielles.</div>
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Évaluation
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
+UID:Cours-90065-1-20260713T091231Z-Index-Education
+DTSTART:20260812T100000Z
+DTEND:20260812T105500Z
+SUMMARY;LANGUAGE=fr:QCM LATIN - ROUX M.
+LOCATION;LANGUAGE=fr:S.115
+DESCRIPTION;LANGUAGE=fr:Matière : LATIN\nProfesseur : ROUX M.\nType : QCM\n
+ Salle : S.115\n\n<div>Un QCM aujourd'hui portant sur le chapitre 5 (La fon
+ dation de Rome : mythes et légendes).</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : LATIN<br/>Professeur : ROUX M.<br/>T
+ ype : QCM<br/>Salle : S.115<br/><div>Un QCM aujourd'hui portant sur le cha
+ pitre 5 (La fondation de Rome : mythes et légendes).</div>
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Cours
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
 UID:Cours-90066-1-20260713T091231Z-Index-Education
-DTSTART:20260803T110000Z
-DTEND:20260803T115500Z
+DTSTART:20260812T110000Z
+DTEND:20260812T115500Z
 SUMMARY;LANGUAGE=fr:ANGLAIS - SMITH A. - [T_ANG01] - <Tle G1> ANG
 LOCATION;LANGUAGE=fr:S.003
-DESCRIPTION;LANGUAGE=fr:Matière : ANGLAIS\nProfesseur : SMITH A.\nGroupe :
-  [T_ANG01]\nPartie de classe : &lt\;Tle G1 ANG&gt\;\nSalle : S.003\n\n<st
- rong>Contenu pédagogique : </strong>\n<div>Chapitre 5 Global citizenship 
- and ethics.</div>\n\n<strong>Donné le 13/07/2026 : </strong>\n<div>Relire
-  le chapitre 5 (Global citizenship and ethics) avant la prochaine séance.
+DESCRIPTION;LANGUAGE=fr:Matière : ANGLAIS\nProfesseur : SMITH A.\nGroupe : 
+ [T_ANG01]\nPartie de classe : &lt\;Tle G1 ANG&gt\;\nSalle : S.003\n\n<stro
+ ng>Contenu pédagogique : </strong>\n<div>Chapitre 5 Global citizenship and
+  ethics.</div>\n\n<strong>Donné le 12/08/2026 : </strong>\n<div>Relire le 
+ chapitre 5 (Global citizenship and ethics) avant la prochaine séance.</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : ANGLAIS<br/>Professeur : SMITH A.<br
+ />Groupe : [T_ANG01]<br/>Partie de classe : &lt;Tle G1 ANG&gt;<br/>Salle :
+  S.003<br/><strong>Contenu pédagogique : </strong><div>Chapitre 5 Global c
+ itizenship and ethics.</div><br/><strong>Donné le 12/08/2026 : </strong><d
+ iv>Relire le chapitre 5 (Global citizenship and ethics) avant la prochaine
+  séance.</div>
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Cours
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
+UID:Cours-90067-1-20260713T091231Z-Index-Education
+DTSTART:20260812T140000Z
+DTEND:20260812T145500Z
+SUMMARY;LANGUAGE=fr:SES - BLANC E. - [T_SES01] - <1ère G2> SES
+LOCATION;LANGUAGE=fr:S.210
+DESCRIPTION;LANGUAGE=fr:Matière : SES\nProfesseur : BLANC E.\nGroupe : [T_S
+ ES01]\nPartie de classe : &lt\;1ère G2 SES&gt\;\nSalle : S.210\n\n<strong>
+ Contenu pédagogique : </strong>\n<div>Chapitre 4 La mondialisation et ses 
+ effets.</div>\n\n<strong>Donné le 12/08/2026 : </strong>\n<div>Apprendre l
+ es points clés du chapitre 4 (La mondialisation et ses effets).</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : SES<br/>Professeur : BLANC E.<br/>Gr
+ oupe : [T_SES01]<br/>Partie de classe : &lt;1ère G2 SES&gt;<br/>Salle : S.
+ 210<br/><strong>Contenu pédagogique : </strong><div>Chapitre 4 La mondiali
+ sation et ses effets.</div><br/><strong>Donné le 12/08/2026 : </strong><di
+ v>Apprendre les points clés du chapitre 4 (La mondialisation et ses effets
+ ).</div>
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Cours
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
+UID:Cours-90080-1-20260716T091231Z-Index-Education
+DTSTART:20260812T150000Z
+DTEND:20260812T155500Z
+SUMMARY;LANGUAGE=fr:ANGLAIS - SMITH A. - [T_ANG01] - <Tle G1> ANG
+LOCATION;LANGUAGE=fr:S.003
+DESCRIPTION;LANGUAGE=fr:Matière : ANGLAIS\nProfesseur : SMITH A.\nGroupe : 
+ [T_ANG01]\nPartie de classe : &lt\;Tle G1 ANG&gt\;\nSalle : S.003\n\n<stro
+ ng>Contenu pédagogique : </strong>\n<div>Chapitre 6 Environmental challeng
+ es worldwide.</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : ANGLAIS<br/>Professeur : SMITH A.<br
+ />Groupe : [T_ANG01]<br/>Partie de classe : &lt;Tle G1 ANG&gt;<br/>Salle :
+  S.003<br/><strong>Contenu pédagogique : </strong><div>Chapitre 6 Environm
+ ental challenges worldwide.</div>
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Évaluation
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
+UID:Cours-90085-1-20260717T091231Z-Index-Education
+DTSTART:20260812T160000Z
+DTEND:20260812T165500Z
+SUMMARY;LANGUAGE=fr:Devoir surveillé SVT - LEROY C.
+LOCATION;LANGUAGE=fr:S.105
+DESCRIPTION;LANGUAGE=fr:Matière : SVT\nProfesseur : LEROY C.\nType : Devoir
+  surveillé\nSalle : S.105\n\n<div>Devoir surveillé aujourd'hui — focus sur
+  les chapitres 2 et 3.</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : SVT<br/>Professeur : LEROY C.<br/>Ty
+ pe : Devoir surveillé<br/>Salle : S.105<br/><div>Devoir surveillé aujourd'
+ hui — focus sur les chapitres 2 et 3.</div>
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Cours
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
+UID:Cours-90068-1-20260714T091231Z-Index-Education
+DTSTART:20260813T080000Z
+DTEND:20260813T085500Z
+SUMMARY;LANGUAGE=fr:SVT - LEROY C. - [T_SVT01] - <2nde 3> SVT
+LOCATION;LANGUAGE=fr:S.105
+DESCRIPTION;LANGUAGE=fr:Matière : SVT\nProfesseur : LEROY C.\nGroupe : [T_S
+ VT01]\nPartie de classe : &lt\;2nde 3 SVT&gt\;\nSalle : S.105\n\n<strong>C
+ ontenu pédagogique : </strong>\n<div>Chapitre 3 La biodiversité et son évo
+ lution.</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : SVT<br/>Professeur : LEROY C.<br/>Gr
+ oupe : [T_SVT01]<br/>Partie de classe : &lt;2nde 3 SVT&gt;<br/>Salle : S.1
+ 05<br/><strong>Contenu pédagogique : </strong><div>Chapitre 3 La biodivers
+ ité et son évolution.</div>
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Cours
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
+UID:Cours-90069-1-20260714T091231Z-Index-Education
+DTSTART:20260813T090000Z
+DTEND:20260813T095500Z
+SUMMARY;LANGUAGE=fr:ALLEMAND - WEBER H. - [T_ALL01] - <3e A> ALL
+LOCATION;LANGUAGE=fr:S.110
+DESCRIPTION;LANGUAGE=fr:Matière : ALLEMAND\nProfesseur : WEBER H.\nGroupe :
+  [T_ALL01]\nPartie de classe : &lt\;3e A ALL&gt\;\nSalle : S.110\n\n<stron
+ g>Contenu pédagogique : </strong>\n<div>Chapitre 6 Voyager en Autriche et 
+ en Suisse.</div>\n\n<strong>Donné le 13/08/2026 : </strong>\n<div>Compléte
+ r la fiche de synthèse sur Voyager en Autriche et en Suisse.</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : ALLEMAND<br/>Professeur : WEBER H.<b
+ r/>Groupe : [T_ALL01]<br/>Partie de classe : &lt;3e A ALL&gt;<br/>Salle : 
+ S.110<br/><strong>Contenu pédagogique : </strong><div>Chapitre 6 Voyager e
+ n Autriche et en Suisse.</div><br/><strong>Donné le 13/08/2026 : </strong>
+ <div>Compléter la fiche de synthèse sur Voyager en Autriche et en Suisse.<
+ /div>
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Évaluation
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
+UID:Cours-90070-1-20260714T091231Z-Index-Education
+DTSTART:20260813T100000Z
+DTEND:20260813T105500Z
+SUMMARY;LANGUAGE=fr:Devoir surveillé NSI - MOREAU T.
+LOCATION;LANGUAGE=fr:Salle Info 1
+DESCRIPTION;LANGUAGE=fr:Matière : NSI\nProfesseur : MOREAU T.\nType : Devoi
+ r surveillé\nSalle : Salle Info 1\n\n<div>Devoir surveillé aujourd'hui — f
+ ocus sur les chapitres 4 et 5.</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : NSI<br/>Professeur : MOREAU T.<br/>T
+ ype : Devoir surveillé<br/>Salle : Salle Info 1<br/><div>Devoir surveillé 
+ aujourd'hui — focus sur les chapitres 4 et 5.</div>
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Cours
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
+UID:Cours-90071-1-20260714T091231Z-Index-Education
+DTSTART:20260813T110000Z
+DTEND:20260813T115500Z
+SUMMARY;LANGUAGE=fr:ESPAGNOL - GARCIA S. - [T_ESP01] - <Tle G1> ESP
+LOCATION;LANGUAGE=fr:S.102
+DESCRIPTION;LANGUAGE=fr:Matière : ESPAGNOL\nProfesseur : GARCIA S.\nGroupe 
+ : [T_ESP01]\nPartie de classe : &lt\;Tle G1 ESP&gt\;\nSalle : S.102\n\n<st
+ rong>Contenu pédagogique : </strong>\n<div>Chapitre 4 Les enjeux environne
+ mentaux en Amérique latine.</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : ESPAGNOL<br/>Professeur : GARCIA S.<
+ br/>Groupe : [T_ESP01]<br/>Partie de classe : &lt;Tle G1 ESP&gt;<br/>Salle
+  : S.102<br/><strong>Contenu pédagogique : </strong><div>Chapitre 4 Les en
+ jeux environnementaux en Amérique latine.</div>
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Cours
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
+UID:Cours-90072-1-20260714T091231Z-Index-Education
+DTSTART:20260813T140000Z
+DTEND:20260813T145500Z
+SUMMARY;LANGUAGE=fr:PHILOSOPHIE - VATTIER V. - [T_PHIL01] - <Tle G1> PHIL
+LOCATION;LANGUAGE=fr:D.151
+DESCRIPTION;LANGUAGE=fr:Matière : PHILOSOPHIE\nProfesseur : VATTIER V.\nGro
+ upe : [T_PHIL01]\nPartie de classe : &lt\;Tle G1 PHIL&gt\;\nSalle : D.151\
+ n\n<strong>Contenu pédagogique : </strong>\n<div>Chapitre 5 L'art et la cu
+ lture.</div>\n\n<strong>Donné le 13/08/2026 : </strong>\n<div>Apprendre le
+ s points clés du chapitre 5 (L'art et la culture).</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : PHILOSOPHIE<br/>Professeur : VATTIER
+  V.<br/>Groupe : [T_PHIL01]<br/>Partie de classe : &lt;Tle G1 PHIL&gt;<br/
+ >Salle : D.151<br/><strong>Contenu pédagogique : </strong><div>Chapitre 5 
+ L'art et la culture.</div><br/><strong>Donné le 13/08/2026 : </strong><div
+ >Apprendre les points clés du chapitre 5 (L'art et la culture).</div>
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Cours
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
+UID:Cours-90081-1-20260716T091231Z-Index-Education
+DTSTART:20260813T150000Z
+DTEND:20260813T155500Z
+SUMMARY;LANGUAGE=fr:PHYSIQUE-CHIMIE - MARTIN L. - [T_PC02] - <1ère G2> PC
+LOCATION;LANGUAGE=fr:S.204
+DESCRIPTION;LANGUAGE=fr:Matière : PHYSIQUE-CHIMIE\nProfesseur : MARTIN L.\n
+ Groupe : [T_PC02]\nPartie de classe : &lt\;1ère G2 PC&gt\;\nSalle : S.204\
+ n\n<strong>Contenu pédagogique : </strong>\n<div>Chapitre 3 L'énergie et s
+ es transferts.</div>\n\n<strong>Donné le 13/08/2026 : </strong>\n<div>Appr
+ endre les points clés du chapitre 3 (L'énergie et ses transferts).</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : PHYSIQUE-CHIMIE<br/>Professeur : MAR
+ TIN L.<br/>Groupe : [T_PC02]<br/>Partie de classe : &lt;1ère G2 PC&gt;<br/
+ >Salle : S.204<br/><strong>Contenu pédagogique : </strong><div>Chapitre 3 
+ L'énergie et ses transferts.</div><br/><strong>Donné le 13/08/2026 : </str
+ ong><div>Apprendre les points clés du chapitre 3 (L'énergie et ses transfe
+ rts).</div>
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Cours
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
+UID:Cours-90086-1-20260717T091231Z-Index-Education
+DTSTART:20260813T160000Z
+DTEND:20260813T165500Z
+SUMMARY;LANGUAGE=fr:FRANÇAIS - LEFEVRE P. - [T_FR01] - <2nde 3> FR
+LOCATION;LANGUAGE=fr:Amphi A
+DESCRIPTION;LANGUAGE=fr:Matière : FRANÇAIS\nProfesseur : LEFEVRE P.\nGroupe
+  : [T_FR01]\nPartie de classe : &lt\;2nde 3 FR&gt\;\nSalle : Amphi A\n\n<s
+ trong>Contenu pédagogique : </strong>\n<div>Chapitre 6 L'écriture autobiog
+ raphique.</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : FRANÇAIS<br/>Professeur : LEFEVRE P.
+ <br/>Groupe : [T_FR01]<br/>Partie de classe : &lt;2nde 3 FR&gt;<br/>Salle 
+ : Amphi A<br/><strong>Contenu pédagogique : </strong><div>Chapitre 6 L'écr
+ iture autobiographique.</div>
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Cours
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
+UID:Cours-90073-1-20260715T091231Z-Index-Education
+DTSTART:20260814T080000Z
+DTEND:20260814T085500Z
+SUMMARY;LANGUAGE=fr:FRANÇAIS - LEFEVRE P. - [T_FR01] - <2nde 3> FR
+LOCATION;LANGUAGE=fr:Amphi A
+DESCRIPTION;LANGUAGE=fr:Matière : FRANÇAIS\nProfesseur : LEFEVRE P.\nGroupe
+  : [T_FR01]\nPartie de classe : &lt\;2nde 3 FR&gt\;\nSalle : Amphi A\n\n<s
+ trong>Contenu pédagogique : </strong>\n<div>Chapitre 5 Le roman réaliste a
+ u XIXe siècle.</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : FRANÇAIS<br/>Professeur : LEFEVRE P.
+ <br/>Groupe : [T_FR01]<br/>Partie de classe : &lt;2nde 3 FR&gt;<br/>Salle 
+ : Amphi A<br/><strong>Contenu pédagogique : </strong><div>Chapitre 5 Le ro
+ man réaliste au XIXe siècle.</div>
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Évaluation
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
+UID:Cours-90074-1-20260715T091231Z-Index-Education
+DTSTART:20260814T090000Z
+DTEND:20260814T095500Z
+SUMMARY;LANGUAGE=fr:Évaluation MATHÉMATIQUES - DUPONT J.
+LOCATION;LANGUAGE=fr:S.101
+DESCRIPTION;LANGUAGE=fr:Matière : MATHÉMATIQUES\nProfesseur : DUPONT J.\nTy
+ pe : Évaluation\nSalle : S.101\n\n<div>Évaluation aujourd'hui sur le chapi
+ tre 5 (Les fonctions exponentielles), soyez prêts !</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : MATHÉMATIQUES<br/>Professeur : DUPON
+ T J.<br/>Type : Évaluation<br/>Salle : S.101<br/><div>Évaluation aujourd'h
+ ui sur le chapitre 5 (Les fonctions exponentielles), soyez prêts !</div>
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Cours
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
+UID:Cours-90075-1-20260715T091231Z-Index-Education
+DTSTART:20260814T100000Z
+DTEND:20260814T105500Z
+SUMMARY;LANGUAGE=fr:LATIN - ROUX M. - [T_LAT01] - <3e A> LAT
+LOCATION;LANGUAGE=fr:S.115
+DESCRIPTION;LANGUAGE=fr:Matière : LATIN\nProfesseur : ROUX M.\nGroupe : [T_
+ LAT01]\nPartie de classe : &lt\;3e A LAT&gt\;\nSalle : S.115\n\n<strong>Co
+ ntenu pédagogique : </strong>\n<div>Chapitre 6 La vie quotidienne des glad
+ iateurs.</div>\n\n<strong>Donné le 14/08/2026 : </strong>\n<div>Relire le 
+ chapitre 6 (La vie quotidienne des gladiateurs) avant la prochaine séance.
  </div>
-X-ALT-DESC;FMTTYPE=text/html:Matière : ANGLAIS<br/>Professeur : SMITH A.<b
- r/>Groupe : [T_ANG01]<br/>Partie de classe : &lt;Tle G1 ANG&gt;<br/>Salle
-  : S.003<br/><strong>Contenu pédagogique : </strong><div>Chapitre 5 Globa
- l citizenship and ethics.</div><br/><strong>Donné le 13/07/2026 : </stron
- g><div>Relire le chapitre 5 (Global citizenship and ethics) avant la proc
+X-ALT-DESC;FMTTYPE=text/html:Matière : LATIN<br/>Professeur : ROUX M.<br/>G
+ roupe : [T_LAT01]<br/>Partie de classe : &lt;3e A LAT&gt;<br/>Salle : S.11
+ 5<br/><strong>Contenu pédagogique : </strong><div>Chapitre 6 La vie quotid
+ ienne des gladiateurs.</div><br/><strong>Donné le 14/08/2026 : </strong><d
+ iv>Relire le chapitre 6 (La vie quotidienne des gladiateurs) avant la proc
  haine séance.</div>
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Cours
-DTSTAMP:20260803T081231Z
-LAST-MODIFIED:20260802T120000Z
-UID:Cours-90067-1-20260713T091231Z-Index-Education
-DTSTART:20260803T140000Z
-DTEND:20260803T145500Z
-SUMMARY;LANGUAGE=fr:SES - BLANC E. - [T_SES01] - <1ère G2> SES
-LOCATION;LANGUAGE=fr:S.210
-DESCRIPTION;LANGUAGE=fr:Matière : SES\nProfesseur : BLANC E.\nGroupe : [T_
- SES01]\nPartie de classe : &lt\;1ère G2 SES&gt\;\nSalle : S.210\n\n<stron
- g>Contenu pédagogique : </strong>\n<div>Chapitre 4 La mondialisation et s
- es effets.</div>\n\n<strong>Donné le 13/07/2026 : </strong>\n<div>Apprend
- re les points clés du chapitre 4 (La mondialisation et ses effets).</div>
-X-ALT-DESC;FMTTYPE=text/html:Matière : SES<br/>Professeur : BLANC E.<br/>G
- roupe : [T_SES01]<br/>Partie de classe : &lt;1ère G2 SES&gt;<br/>Salle : 
- S.210<br/><strong>Contenu pédagogique : </strong><div>Chapitre 4 La mondi
- alisation et ses effets.</div><br/><strong>Donné le 13/07/2026 : </strong
- ><div>Apprendre les points clés du chapitre 4 (La mondialisation et ses e
- ffets).</div>
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Cours
-DTSTAMP:20260804T081231Z
-LAST-MODIFIED:20260803T120000Z
-UID:Cours-90068-1-20260714T091231Z-Index-Education
-DTSTART:20260804T080000Z
-DTEND:20260804T085500Z
-SUMMARY;LANGUAGE=fr:SVT - LEROY C. - [T_SVT01] - <2nde 3> SVT
-LOCATION;LANGUAGE=fr:S.105
-DESCRIPTION;LANGUAGE=fr:Matière : SVT\nProfesseur : LEROY C.\nGroupe : [T_
- SVT01]\nPartie de classe : &lt\;2nde 3 SVT&gt\;\nSalle : S.105\n\n<strong
- >Contenu pédagogique : </strong>\n<div>Chapitre 3 La biodiversité et son 
- évolution.</div>
-X-ALT-DESC;FMTTYPE=text/html:Matière : SVT<br/>Professeur : LEROY C.<br/>G
- roupe : [T_SVT01]<br/>Partie de classe : &lt;2nde 3 SVT&gt;<br/>Salle : S
- .105<br/><strong>Contenu pédagogique : </strong><div>Chapitre 3 La biodiv
- ersité et son évolution.</div>
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Cours
-DTSTAMP:20260804T081231Z
-LAST-MODIFIED:20260803T120000Z
-UID:Cours-90069-1-20260714T091231Z-Index-Education
-DTSTART:20260804T090000Z
-DTEND:20260804T095500Z
-SUMMARY;LANGUAGE=fr:ALLEMAND - WEBER H. - [T_ALL01] - <3e A> ALL
-LOCATION;LANGUAGE=fr:S.110
-DESCRIPTION;LANGUAGE=fr:Matière : ALLEMAND\nProfesseur : WEBER H.\nGroupe 
- : [T_ALL01]\nPartie de classe : &lt\;3e A ALL&gt\;\nSalle : S.110\n\n<str
- ong>Contenu pédagogique : </strong>\n<div>Chapitre 6 Voyager en Autriche 
- et en Suisse.</div>\n\n<strong>Donné le 14/07/2026 : </strong>\n<div>Comp
- léter la fiche de synthèse sur Voyager en Autriche et en Suisse.</div>
-X-ALT-DESC;FMTTYPE=text/html:Matière : ALLEMAND<br/>Professeur : WEBER H.<
- br/>Groupe : [T_ALL01]<br/>Partie de classe : &lt;3e A ALL&gt;<br/>Salle 
- : S.110<br/><strong>Contenu pédagogique : </strong><div>Chapitre 6 Voyage
- r en Autriche et en Suisse.</div><br/><strong>Donné le 14/07/2026 : </str
- ong><div>Compléter la fiche de synthèse sur Voyager en Autriche et en Sui
- sse.</div>
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Évaluation
-DTSTAMP:20260804T081231Z
-LAST-MODIFIED:20260803T120000Z
-UID:Cours-90070-1-20260714T091231Z-Index-Education
-DTSTART:20260804T100000Z
-DTEND:20260804T105500Z
-SUMMARY;LANGUAGE=fr:Devoir surveillé NSI - MOREAU T.
-LOCATION;LANGUAGE=fr:Salle Info 1
-DESCRIPTION;LANGUAGE=fr:Matière : NSI\nProfesseur : MOREAU T.\nType : Devo
- ir surveillé\nSalle : Salle Info 1\n\n<div>Devoir surveillé aujourd'hui —
-  focus sur les chapitres 4 et 5.</div>
-X-ALT-DESC;FMTTYPE=text/html:Matière : NSI<br/>Professeur : MOREAU T.<br/>
- Type : Devoir surveillé<br/>Salle : Salle Info 1<br/><div>Devoir surveill
- é aujourd'hui — focus sur les chapitres 4 et 5.</div>
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Cours
-DTSTAMP:20260804T081231Z
-LAST-MODIFIED:20260803T120000Z
-UID:Cours-90071-1-20260714T091231Z-Index-Education
-DTSTART:20260804T110000Z
-DTEND:20260804T115500Z
-SUMMARY;LANGUAGE=fr:ESPAGNOL - GARCIA S. - [T_ESP01] - <Tle G1> ESP
-LOCATION;LANGUAGE=fr:S.102
-DESCRIPTION;LANGUAGE=fr:Matière : ESPAGNOL\nProfesseur : GARCIA S.\nGroupe
-  : [T_ESP01]\nPartie de classe : &lt\;Tle G1 ESP&gt\;\nSalle : S.102\n\n<
- strong>Contenu pédagogique : </strong>\n<div>Chapitre 4 Les enjeux enviro
- nnementaux en Amérique latine.</div>
-X-ALT-DESC;FMTTYPE=text/html:Matière : ESPAGNOL<br/>Professeur : GARCIA S.
- <br/>Groupe : [T_ESP01]<br/>Partie de classe : &lt;Tle G1 ESP&gt;<br/>Sal
- le : S.102<br/><strong>Contenu pédagogique : </strong><div>Chapitre 4 Les
-  enjeux environnementaux en Amérique latine.</div>
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Cours
-DTSTAMP:20260804T081231Z
-LAST-MODIFIED:20260803T120000Z
-UID:Cours-90072-1-20260714T091231Z-Index-Education
-DTSTART:20260804T140000Z
-DTEND:20260804T145500Z
-SUMMARY;LANGUAGE=fr:PHILOSOPHIE - VATTIER V. - [T_PHIL01] - <Tle G1> PHIL
-LOCATION;LANGUAGE=fr:D.151
-DESCRIPTION;LANGUAGE=fr:Matière : PHILOSOPHIE\nProfesseur : VATTIER V.\nGr
- oupe : [T_PHIL01]\nPartie de classe : &lt\;Tle G1 PHIL&gt\;\nSalle : D.15
- 1\n\n<strong>Contenu pédagogique : </strong>\n<div>Chapitre 5 L'art et la
-  culture.</div>\n\n<strong>Donné le 14/07/2026 : </strong>\n<div>Apprendr
- e les points clés du chapitre 5 (L'art et la culture).</div>
-X-ALT-DESC;FMTTYPE=text/html:Matière : PHILOSOPHIE<br/>Professeur : VATTIE
- R V.<br/>Groupe : [T_PHIL01]<br/>Partie de classe : &lt;Tle G1 PHIL&gt;<b
- r/>Salle : D.151<br/><strong>Contenu pédagogique : </strong><div>Chapitre
-  5 L'art et la culture.</div><br/><strong>Donné le 14/07/2026 : </strong>
- <div>Apprendre les points clés du chapitre 5 (L'art et la culture).</div>
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Cours
-DTSTAMP:20260805T081231Z
-LAST-MODIFIED:20260804T120000Z
-UID:Cours-90073-1-20260715T091231Z-Index-Education
-DTSTART:20260805T080000Z
-DTEND:20260805T085500Z
-SUMMARY;LANGUAGE=fr:FRANÇAIS - LEFEVRE P. - [T_FR01] - <2nde 3> FR
-LOCATION;LANGUAGE=fr:Amphi A
-DESCRIPTION;LANGUAGE=fr:Matière : FRANÇAIS\nProfesseur : LEFEVRE P.\nGroup
- e : [T_FR01]\nPartie de classe : &lt\;2nde 3 FR&gt\;\nSalle : Amphi A\n\n
- <strong>Contenu pédagogique : </strong>\n<div>Chapitre 5 Le roman réalist
- e au XIXe siècle.</div>
-X-ALT-DESC;FMTTYPE=text/html:Matière : FRANÇAIS<br/>Professeur : LEFEVRE P
- .<br/>Groupe : [T_FR01]<br/>Partie de classe : &lt;2nde 3 FR&gt;<br/>Sall
- e : Amphi A<br/><strong>Contenu pédagogique : </strong><div>Chapitre 5 Le
-  roman réaliste au XIXe siècle.</div>
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Évaluation
-DTSTAMP:20260805T081231Z
-LAST-MODIFIED:20260804T120000Z
-UID:Cours-90074-1-20260715T091231Z-Index-Education
-DTSTART:20260805T090000Z
-DTEND:20260805T095500Z
-SUMMARY;LANGUAGE=fr:Évaluation MATHÉMATIQUES - DUPONT J.
-LOCATION;LANGUAGE=fr:S.101
-DESCRIPTION;LANGUAGE=fr:Matière : MATHÉMATIQUES\nProfesseur : DUPONT J.\nT
- ype : Évaluation\nSalle : S.101\n\n<div>Évaluation aujourd'hui sur le cha
- pitre 5 (Les fonctions exponentielles), soyez prêts !</div>
-X-ALT-DESC;FMTTYPE=text/html:Matière : MATHÉMATIQUES<br/>Professeur : DUPO
- NT J.<br/>Type : Évaluation<br/>Salle : S.101<br/><div>Évaluation aujourd
- 'hui sur le chapitre 5 (Les fonctions exponentielles), soyez prêts !</div
- >
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Cours
-DTSTAMP:20260805T081231Z
-LAST-MODIFIED:20260804T120000Z
-UID:Cours-90075-1-20260715T091231Z-Index-Education
-DTSTART:20260805T100000Z
-DTEND:20260805T105500Z
-SUMMARY;LANGUAGE=fr:LATIN - ROUX M. - [T_LAT01] - <3e A> LAT
-LOCATION;LANGUAGE=fr:S.115
-DESCRIPTION;LANGUAGE=fr:Matière : LATIN\nProfesseur : ROUX M.\nGroupe : [T
- _LAT01]\nPartie de classe : &lt\;3e A LAT&gt\;\nSalle : S.115\n\n<strong>
- Contenu pédagogique : </strong>\n<div>Chapitre 6 La vie quotidienne des g
- ladiateurs.</div>\n\n<strong>Donné le 15/07/2026 : </strong>\n<div>Relire
-  le chapitre 6 (La vie quotidienne des gladiateurs) avant la prochaine sé
- ance.</div>
-X-ALT-DESC;FMTTYPE=text/html:Matière : LATIN<br/>Professeur : ROUX M.<br/>
- Groupe : [T_LAT01]<br/>Partie de classe : &lt;3e A LAT&gt;<br/>Salle : S.
- 115<br/><strong>Contenu pédagogique : </strong><div>Chapitre 6 La vie quo
- tidienne des gladiateurs.</div><br/><strong>Donné le 15/07/2026 : </stron
- g><div>Relire le chapitre 6 (La vie quotidienne des gladiateurs) avant la
-  prochaine séance.</div>
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Cours
-DTSTAMP:20260805T081231Z
-LAST-MODIFIED:20260804T120000Z
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
 UID:Cours-90076-1-20260715T091231Z-Index-Education
-DTSTART:20260805T110000Z
-DTEND:20260805T115500Z
+DTSTART:20260814T110000Z
+DTEND:20260814T115500Z
 SUMMARY;LANGUAGE=fr:NSI - MOREAU T. - [T_NSI01] - <1ère G2> NSI
 LOCATION;LANGUAGE=fr:Salle Info 1
-DESCRIPTION;LANGUAGE=fr:Matière : NSI\nProfesseur : MOREAU T.\nGroupe : [T
- _NSI01]\nPartie de classe : &lt\;1ère G2 NSI&gt\;\nSalle : Salle Info 1\n
- \n<strong>Contenu pédagogique : </strong>\n<div>Chapitre 6 Les architectu
- res matérielles.</div>
-X-ALT-DESC;FMTTYPE=text/html:Matière : NSI<br/>Professeur : MOREAU T.<br/>
- Groupe : [T_NSI01]<br/>Partie de classe : &lt;1ère G2 NSI&gt;<br/>Salle :
-  Salle Info 1<br/><strong>Contenu pédagogique : </strong><div>Chapitre 6 
- Les architectures matérielles.</div>
+DESCRIPTION;LANGUAGE=fr:Matière : NSI\nProfesseur : MOREAU T.\nGroupe : [T_
+ NSI01]\nPartie de classe : &lt\;1ère G2 NSI&gt\;\nSalle : Salle Info 1\n\n
+ <strong>Contenu pédagogique : </strong>\n<div>Chapitre 6 Les architectures
+  matérielles.</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : NSI<br/>Professeur : MOREAU T.<br/>G
+ roupe : [T_NSI01]<br/>Partie de classe : &lt;1ère G2 NSI&gt;<br/>Salle : S
+ alle Info 1<br/><strong>Contenu pédagogique : </strong><div>Chapitre 6 Les
+  architectures matérielles.</div>
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Cours
-DTSTAMP:20260805T081231Z
-LAST-MODIFIED:20260804T120000Z
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
 UID:Cours-90077-1-20260715T091231Z-Index-Education
-DTSTART:20260805T140000Z
-DTEND:20260805T145500Z
-SUMMARY;LANGUAGE=fr:HISTOIRE-GÉOGRAPHIE - DURAND M. - [T_HG03] - <2nde 3> 
- HG
+DTSTART:20260814T140000Z
+DTEND:20260814T145500Z
+SUMMARY;LANGUAGE=fr:HISTOIRE-GÉOGRAPHIE - DURAND M. - [T_HG03] - <2nde 3> H
+ G
 LOCATION;LANGUAGE=fr:S.301
-DESCRIPTION;LANGUAGE=fr:Matière : HISTOIRE-GÉOGRAPHIE\nProfesseur : DURAND
-  M.\nGroupe : [T_HG03]\nPartie de classe : &lt\;2nde 3 HG&gt\;\nSalle : S
- .301\n\n<strong>Contenu pédagogique : </strong>\n<div>Chapitre 4 La décol
- onisation.</div>
-X-ALT-DESC;FMTTYPE=text/html:Matière : HISTOIRE-GÉOGRAPHIE<br/>Professeur 
- : DURAND M.<br/>Groupe : [T_HG03]<br/>Partie de classe : &lt;2nde 3 HG&gt
- ;<br/>Salle : S.301<br/><strong>Contenu pédagogique : </strong><div>Chapi
- tre 4 La décolonisation.</div>
+DESCRIPTION;LANGUAGE=fr:Matière : HISTOIRE-GÉOGRAPHIE\nProfesseur : DURAND 
+ M.\nGroupe : [T_HG03]\nPartie de classe : &lt\;2nde 3 HG&gt\;\nSalle : S.3
+ 01\n\n<strong>Contenu pédagogique : </strong>\n<div>Chapitre 4 La décoloni
+ sation.</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : HISTOIRE-GÉOGRAPHIE<br/>Professeur :
+  DURAND M.<br/>Groupe : [T_HG03]<br/>Partie de classe : &lt;2nde 3 HG&gt;<
+ br/>Salle : S.301<br/><strong>Contenu pédagogique : </strong><div>Chapitre
+  4 La décolonisation.</div>
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Cours
-DTSTAMP:20260806T081231Z
-LAST-MODIFIED:20260805T120000Z
-UID:Cours-90078-1-20260716T091231Z-Index-Education
-DTSTART:20260806T080000Z
-DTEND:20260806T085500Z
-SUMMARY;LANGUAGE=fr:EMC - SIMON N. - [T_EMC01] - <4e B> EMC
-LOCATION;LANGUAGE=fr:S.215
-DESCRIPTION;LANGUAGE=fr:Matière : EMC\nProfesseur : SIMON N.\nGroupe : [T_
- EMC01]\nPartie de classe : &lt\;4e B EMC&gt\;\nSalle : S.215\n\n<strong>C
- ontenu pédagogique : </strong>\n<div>Chapitre 5 Les médias et l'informati
- on.</div>\n\n<strong>Donné le 16/07/2026 : </strong>\n<div>Faire les exer
- cices d'application du chapitre 5.</div>
-X-ALT-DESC;FMTTYPE=text/html:Matière : EMC<br/>Professeur : SIMON N.<br/>G
- roupe : [T_EMC01]<br/>Partie de classe : &lt;4e B EMC&gt;<br/>Salle : S.2
- 15<br/><strong>Contenu pédagogique : </strong><div>Chapitre 5 Les médias 
- et l'information.</div><br/><strong>Donné le 16/07/2026 : </strong><div>F
- aire les exercices d'application du chapitre 5.</div>
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Évaluation
-DTSTAMP:20260806T081231Z
-LAST-MODIFIED:20260805T120000Z
-UID:Cours-90079-1-20260716T091231Z-Index-Education
-DTSTART:20260806T090000Z
-DTEND:20260806T095500Z
-SUMMARY;LANGUAGE=fr:Interrogation écrite ALLEMAND - WEBER H.
-LOCATION;LANGUAGE=fr:S.110
-DESCRIPTION;LANGUAGE=fr:Matière : ALLEMAND\nProfesseur : WEBER H.\nType : 
- Interrogation écrite\nSalle : S.110\n\n<div>Interrogation écrite aujourd'
- hui sur le chapitre 6 (Voyager en Autriche et en Suisse), soyez prêts !</
- div>
-X-ALT-DESC;FMTTYPE=text/html:Matière : ALLEMAND<br/>Professeur : WEBER H.<
- br/>Type : Interrogation écrite<br/>Salle : S.110<br/><div>Interrogation 
- écrite aujourd'hui sur le chapitre 6 (Voyager en Autriche et en Suisse), 
- soyez prêts !</div>
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Cours
-DTSTAMP:20260806T081231Z
-LAST-MODIFIED:20260805T120000Z
-UID:Cours-90080-1-20260716T091231Z-Index-Education
-DTSTART:20260806T100000Z
-DTEND:20260806T105500Z
-SUMMARY;LANGUAGE=fr:ANGLAIS - SMITH A. - [T_ANG01] - <Tle G1> ANG
-LOCATION;LANGUAGE=fr:S.003
-DESCRIPTION;LANGUAGE=fr:Matière : ANGLAIS\nProfesseur : SMITH A.\nGroupe :
-  [T_ANG01]\nPartie de classe : &lt\;Tle G1 ANG&gt\;\nSalle : S.003\n\n<st
- rong>Contenu pédagogique : </strong>\n<div>Chapitre 6 Environmental chall
- enges worldwide.</div>
-X-ALT-DESC;FMTTYPE=text/html:Matière : ANGLAIS<br/>Professeur : SMITH A.<b
- r/>Groupe : [T_ANG01]<br/>Partie de classe : &lt;Tle G1 ANG&gt;<br/>Salle
-  : S.003<br/><strong>Contenu pédagogique : </strong><div>Chapitre 6 Envir
- onmental challenges worldwide.</div>
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Cours
-DTSTAMP:20260806T081231Z
-LAST-MODIFIED:20260805T120000Z
-UID:Cours-90081-1-20260716T091231Z-Index-Education
-DTSTART:20260806T110000Z
-DTEND:20260806T115500Z
-SUMMARY;LANGUAGE=fr:PHYSIQUE-CHIMIE - MARTIN L. - [T_PC02] - <1ère G2> PC
-LOCATION;LANGUAGE=fr:S.204
-DESCRIPTION;LANGUAGE=fr:Matière : PHYSIQUE-CHIMIE\nProfesseur : MARTIN L.\
- nGroupe : [T_PC02]\nPartie de classe : &lt\;1ère G2 PC&gt\;\nSalle : S.20
- 4\n\n<strong>Contenu pédagogique : </strong>\n<div>Chapitre 3 L'énergie e
- t ses transferts.</div>\n\n<strong>Donné le 16/07/2026 : </strong>\n<div>
- Apprendre les points clés du chapitre 3 (L'énergie et ses transferts).</d
- iv>
-X-ALT-DESC;FMTTYPE=text/html:Matière : PHYSIQUE-CHIMIE<br/>Professeur : MA
- RTIN L.<br/>Groupe : [T_PC02]<br/>Partie de classe : &lt;1ère G2 PC&gt;<b
- r/>Salle : S.204<br/><strong>Contenu pédagogique : </strong><div>Chapitre
-  3 L'énergie et ses transferts.</div><br/><strong>Donné le 16/07/2026 : <
- /strong><div>Apprendre les points clés du chapitre 3 (L'énergie et ses tr
- ansferts).</div>
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Cours
-DTSTAMP:20260806T081231Z
-LAST-MODIFIED:20260805T120000Z
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
 UID:Cours-90082-1-20260716T091231Z-Index-Education
-DTSTART:20260806T140000Z
-DTEND:20260806T145500Z
+DTSTART:20260814T150000Z
+DTEND:20260814T155500Z
 SUMMARY;LANGUAGE=fr:ESPAGNOL - GARCIA S. - [T_ESP01] - <Tle G1> ESP
 LOCATION;LANGUAGE=fr:S.102
-DESCRIPTION;LANGUAGE=fr:Matière : ESPAGNOL\nProfesseur : GARCIA S.\nGroupe
-  : [T_ESP01]\nPartie de classe : &lt\;Tle G1 ESP&gt\;\nSalle : S.102\n\n<
- strong>Contenu pédagogique : </strong>\n<div>Chapitre 5 Les traditions cu
- linaires espagnoles.</div>
-X-ALT-DESC;FMTTYPE=text/html:Matière : ESPAGNOL<br/>Professeur : GARCIA S.
- <br/>Groupe : [T_ESP01]<br/>Partie de classe : &lt;Tle G1 ESP&gt;<br/>Sal
- le : S.102<br/><strong>Contenu pédagogique : </strong><div>Chapitre 5 Les
-  traditions culinaires espagnoles.</div>
+DESCRIPTION;LANGUAGE=fr:Matière : ESPAGNOL\nProfesseur : GARCIA S.\nGroupe 
+ : [T_ESP01]\nPartie de classe : &lt\;Tle G1 ESP&gt\;\nSalle : S.102\n\n<st
+ rong>Contenu pédagogique : </strong>\n<div>Chapitre 5 Les traditions culin
+ aires espagnoles.</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : ESPAGNOL<br/>Professeur : GARCIA S.<
+ br/>Groupe : [T_ESP01]<br/>Partie de classe : &lt;Tle G1 ESP&gt;<br/>Salle
+  : S.102<br/><strong>Contenu pédagogique : </strong><div>Chapitre 5 Les tr
+ aditions culinaires espagnoles.</div>
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Cours
-DTSTAMP:20260807T081231Z
-LAST-MODIFIED:20260806T120000Z
-UID:Cours-90083-1-20260717T091231Z-Index-Education
-DTSTART:20260807T080000Z
-DTEND:20260807T085500Z
-SUMMARY;LANGUAGE=fr:MATHÉMATIQUES - DUPONT J. - [T_MATH01] - <1ère G2> MAT
- H
-LOCATION;LANGUAGE=fr:S.101
-DESCRIPTION;LANGUAGE=fr:Matière : MATHÉMATIQUES\nProfesseur : DUPONT J.\nG
- roupe : [T_MATH01]\nPartie de classe : &lt\;1ère G2 MATH&gt\;\nSalle : S.
- 101\n\n<strong>Contenu pédagogique : </strong>\n<div>Chapitre 6 Les stati
- stiques et probabilités.</div>
-X-ALT-DESC;FMTTYPE=text/html:Matière : MATHÉMATIQUES<br/>Professeur : DUPO
- NT J.<br/>Groupe : [T_MATH01]<br/>Partie de classe : &lt;1ère G2 MATH&gt;
- <br/>Salle : S.101<br/><strong>Contenu pédagogique : </strong><div>Chapit
- re 6 Les statistiques et probabilités.</div>
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Cours
-DTSTAMP:20260807T081231Z
-LAST-MODIFIED:20260806T120000Z
-UID:Cours-90084-1-20260717T091231Z-Index-Education
-DTSTART:20260807T090000Z
-DTEND:20260807T095500Z
-SUMMARY;LANGUAGE=fr:SES - BLANC E. - [T_SES01] - <1ère G2> SES
-LOCATION;LANGUAGE=fr:S.210
-DESCRIPTION;LANGUAGE=fr:Matière : SES\nProfesseur : BLANC E.\nGroupe : [T_
- SES01]\nPartie de classe : &lt\;1ère G2 SES&gt\;\nSalle : S.210\n\n<stron
- g>Contenu pédagogique : </strong>\n<div>Chapitre 5 L'entreprise et sa str
- atégie.</div>\n\n<strong>Donné le 17/07/2026 : </strong>\n<div>Relire le 
- chapitre 5 (L'entreprise et sa stratégie) avant la prochaine séance.</div
- >
-X-ALT-DESC;FMTTYPE=text/html:Matière : SES<br/>Professeur : BLANC E.<br/>G
- roupe : [T_SES01]<br/>Partie de classe : &lt;1ère G2 SES&gt;<br/>Salle : 
- S.210<br/><strong>Contenu pédagogique : </strong><div>Chapitre 5 L'entrep
- rise et sa stratégie.</div><br/><strong>Donné le 17/07/2026 : </strong><d
- iv>Relire le chapitre 5 (L'entreprise et sa stratégie) avant la prochaine
-  séance.</div>
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Évaluation
-DTSTAMP:20260807T081231Z
-LAST-MODIFIED:20260806T120000Z
-UID:Cours-90085-1-20260717T091231Z-Index-Education
-DTSTART:20260807T100000Z
-DTEND:20260807T105500Z
-SUMMARY;LANGUAGE=fr:Devoir surveillé SVT - LEROY C.
-LOCATION;LANGUAGE=fr:S.105
-DESCRIPTION;LANGUAGE=fr:Matière : SVT\nProfesseur : LEROY C.\nType : Devoi
- r surveillé\nSalle : S.105\n\n<div>Devoir surveillé aujourd'hui — focus s
- ur les chapitres 2 et 3.</div>
-X-ALT-DESC;FMTTYPE=text/html:Matière : SVT<br/>Professeur : LEROY C.<br/>T
- ype : Devoir surveillé<br/>Salle : S.105<br/><div>Devoir surveillé aujour
- d'hui — focus sur les chapitres 2 et 3.</div>
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Cours
-DTSTAMP:20260807T081231Z
-LAST-MODIFIED:20260806T120000Z
-UID:Cours-90086-1-20260717T091231Z-Index-Education
-DTSTART:20260807T110000Z
-DTEND:20260807T115500Z
-SUMMARY;LANGUAGE=fr:FRANÇAIS - LEFEVRE P. - [T_FR01] - <2nde 3> FR
-LOCATION;LANGUAGE=fr:Amphi A
-DESCRIPTION;LANGUAGE=fr:Matière : FRANÇAIS\nProfesseur : LEFEVRE P.\nGroup
- e : [T_FR01]\nPartie de classe : &lt\;2nde 3 FR&gt\;\nSalle : Amphi A\n\n
- <strong>Contenu pédagogique : </strong>\n<div>Chapitre 6 L'écriture autob
- iographique.</div>
-X-ALT-DESC;FMTTYPE=text/html:Matière : FRANÇAIS<br/>Professeur : LEFEVRE P
- .<br/>Groupe : [T_FR01]<br/>Partie de classe : &lt;2nde 3 FR&gt;<br/>Sall
- e : Amphi A<br/><strong>Contenu pédagogique : </strong><div>Chapitre 6 L'
- écriture autobiographique.</div>
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Cours
-DTSTAMP:20260807T081231Z
-LAST-MODIFIED:20260806T120000Z
+DTSTAMP:20260808T090000Z
+LAST-MODIFIED:20260808T090000Z
 UID:Cours-90087-1-20260717T091231Z-Index-Education
-DTSTART:20260807T140000Z
-DTEND:20260807T145500Z
+DTSTART:20260814T160000Z
+DTEND:20260814T165500Z
 SUMMARY;LANGUAGE=fr:NSI - MOREAU T. - [T_NSI01] - <1ère G2> NSI
 LOCATION;LANGUAGE=fr:Salle Info 1
-DESCRIPTION;LANGUAGE=fr:Matière : NSI\nProfesseur : MOREAU T.\nGroupe : [T
- _NSI01]\nPartie de classe : &lt\;1ère G2 NSI&gt\;\nSalle : Salle Info 1\n
- \n<strong>Contenu pédagogique : </strong>\n<div>Chapitre 7 La programmati
- on orientée objet.</div>\n\n<strong>Donné le 17/07/2026 : </strong>\n<div
- >Compléter la fiche de synthèse sur La programmation orientée objet.</div
- >
-X-ALT-DESC;FMTTYPE=text/html:Matière : NSI<br/>Professeur : MOREAU T.<br/>
- Groupe : [T_NSI01]<br/>Partie de classe : &lt;1ère G2 NSI&gt;<br/>Salle :
-  Salle Info 1<br/><strong>Contenu pédagogique : </strong><div>Chapitre 7 
- La programmation orientée objet.</div><br/><strong>Donné le 17/07/2026 : 
- </strong><div>Compléter la fiche de synthèse sur La programmation orienté
- e objet.</div>
+DESCRIPTION;LANGUAGE=fr:Matière : NSI\nProfesseur : MOREAU T.\nGroupe : [T_
+ NSI01]\nPartie de classe : &lt\;1ère G2 NSI&gt\;\nSalle : Salle Info 1\n\n
+ <strong>Contenu pédagogique : </strong>\n<div>Chapitre 7 La programmation 
+ orientée objet.</div>\n\n<strong>Donné le 14/08/2026 : </strong>\n<div>Com
+ pléter la fiche de synthèse sur La programmation orientée objet.</div>
+X-ALT-DESC;FMTTYPE=text/html:Matière : NSI<br/>Professeur : MOREAU T.<br/>G
+ roupe : [T_NSI01]<br/>Partie de classe : &lt;1ère G2 NSI&gt;<br/>Salle : S
+ alle Info 1<br/><strong>Contenu pédagogique : </strong><div>Chapitre 7 La 
+ programmation orientée objet.</div><br/><strong>Donné le 14/08/2026 : </st
+ rong><div>Compléter la fiche de synthèse sur La programmation orientée obj
+ et.</div>
 END:VEVENT
 END:VCALENDAR
